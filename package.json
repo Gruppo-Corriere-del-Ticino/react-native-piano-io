@@ -10,7 +10,7 @@
     "test": "jest"
   },
   "dependencies": {
-    "apisauce": "^2.1.6",
+    "apisauce": "^3.2.2",
     "react": "18.2.0",
     "react-native": "^0.71.6"
   },
